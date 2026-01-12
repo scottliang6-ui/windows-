@@ -1,0 +1,8 @@
+{
+  "name": "LANSync Pro - High-Res Screen Share",
+  "description": "A high-performance LAN screen sharing solution with AI-powered frame analysis and real-time collaboration tools.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
